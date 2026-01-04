@@ -75,7 +75,7 @@ const Navbar = () => {
                     {/* Logo */}
                     <Link href="/" className="group relative z-50 flex items-center gap-1">
                         <span className="text-2xl font-black tracking-tighter text-white transition-all group-hover:text-neon-blue">
-                            Priya_
+                            Astha_
                             <span className="text-neon-blue transition-all group-hover:text-white">
                                 Portfolio
                             </span>

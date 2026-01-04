@@ -51,7 +51,7 @@ const Hero = () => {
                     transition={{ duration: 0.5, delay: 0.1 }}
                     className="text-4xl font-black tracking-tighter text-white sm:text-7xl lg:text-8xl whitespace-nowrap"
                 >
-                    Priya <span className="text-gray-400">Kumari</span>
+                    Astha <span className="text-gray-400">Srivastava</span>
                 </motion.h1>
 
                 {/* Typing Role */}
@@ -72,8 +72,8 @@ const Hero = () => {
                     transition={{ duration: 0.5, delay: 0.3 }}
                     className="mt-8 max-w-2xl text-lg leading-relaxed text-gray-400 sm:text-xl"
                 >
-                    I build <span className="text-white font-semibold">scalable, high-performance</span> web applications and turn
-                    complex problems into <span className="text-white font-semibold">clean, user-focused solutions</span>.
+                    I develop <span className="text-white font-semibold">scalable, high-performing</span> web applications and simplify
+                    complex problems into <span className="text-white font-semibold">easy, user-friendly solutions</span>.
                 </motion.p>
 
                 {/* Buttons */}
@@ -94,7 +94,7 @@ const Hero = () => {
                         View My Work <ArrowRight size={20} />
                     </a>
                     <Link
-                        href="https://drive.google.com/file/d/1y90XdMJbJ-DCEitNy6Wu_KA5s9QFy2Qd/view?usp=sharing"
+                        href="https://drive.google.com/file/d/1IWj3zhGO6YX_cqKdJrDgBdpwUqU8TDdC/view?usp=drivesdk"
                         target="_blank"
                         className="flex items-center gap-2 rounded-lg border border-gray-700 bg-white/5 px-8 py-4 text-lg font-bold text-white backdrop-blur-md transition-all hover:bg-white/10 hover:border-white/30"
                     >
@@ -110,14 +110,14 @@ const Hero = () => {
                     className="mt-16 flex gap-6 text-gray-400"
                 >
                     <a
-                        href="https://github.com/priy23"
+                        href="https://github.com/astha434"
                         target="_blank"
                         className="transform transition-colors hover:scale-110 hover:text-neon-blue"
                     >
                         <Github size={28} />
                     </a>
                     <a
-                        href="https://www.linkedin.com/in/priya-kumari-a8180928a/"
+                        href="https://www.linkedin.com/in/astha-srivastava-a7201627a/"
                         target="_blank"
                         className="transform transition-colors hover:scale-110 hover:text-neon-blue"
                     >
@@ -125,14 +125,14 @@ const Hero = () => {
                     </a>
                     {/* Replaced Twitter with LeetCode */}
                     <a
-                        href="https://leetcode.com/u/Priya_Kumari2528/"
+                        href="https://leetcode.com/u/Astha-codekiller_1/"
                         target="_blank"
                         className="transform transition-colors hover:scale-110 hover:text-neon-blue"
                     >
                         <LeetCodeIcon size={28} />
                     </a>
                     <a
-                        href="mailto:pkumari61002@gmail.com"
+                        href="mailto:astha.mth229@gmail.com"
                         className="transform transition-colors hover:scale-110 hover:text-neon-blue"
                     >
                         <Mail size={28} />

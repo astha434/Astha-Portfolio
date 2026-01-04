@@ -12,8 +12,8 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Priya Portfolio | Software Engineer",
-  description: "Portfolio of Priya Kumari, a Software Engineer and Data Analyst.",
+  title: "Astha Srivastava | Software Engineer",
+  description: "Portfolio of Astha Srivastava, a Software Engineer and Data Analyst.",
 };
 
 export default function RootLayout({

@@ -95,14 +95,14 @@ const About = () => {
 
                         {/* Code Content */}
                         <div className="p-6 font-mono text-sm leading-7 sm:text-base">
-                            <span className="text-neon-purple">const</span> <span className="text-blue-400">Priya</span>{" "}
+                            <span className="text-neon-purple">const</span> <span className="text-blue-400">Astha</span>{" "}
                             <span className="text-white">=</span> <span className="text-yellow-400">{"{"}</span>
                             <br />
                             &nbsp;&nbsp;<span className="text-white">education:</span>{" "}
                             <span className="text-green-400">"Chandigarh University"</span>,
                             <br />
                             &nbsp;&nbsp;<span className="text-white">experience:</span>{" "}
-                            <span className="text-green-400">"HighRadius Intern"</span>,
+                            <span className="text-green-400">"HighRadius Training"</span>,
                             <br />
                             &nbsp;&nbsp;<span className="text-white">skills:</span>{" "}
                             <span className="text-yellow-400">["</span>

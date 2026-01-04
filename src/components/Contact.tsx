@@ -17,9 +17,9 @@ const Contact = () => {
         setLoading(true);
 
         // REPLACE THESE WITH YOUR ACTUAL EMAILJS CREDENTIALS
-        const SERVICE_ID = "service_lvv9xfa";
-        const TEMPLATE_ID = "template_xinwy7t";
-        const PUBLIC_KEY = "eaSI3S9MnnMuGe73P";
+        const SERVICE_ID = "service_5wdpq4s";
+        const TEMPLATE_ID = "template_8xw2cih";
+        const PUBLIC_KEY = "V-VbhSof2mJgYH3b-";
 
         if (formRef.current) {
             emailjs.sendForm(SERVICE_ID, TEMPLATE_ID, formRef.current, PUBLIC_KEY)
